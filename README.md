@@ -10,7 +10,7 @@ credit the people who had it.
 It works as preprints for ideas. Each idea gets a permanent id, a page with an abstract, a
 subject category, dated versions, a citation and a PDF. An author can revise an idea, and
 the earlier versions stay readable. Browse the ideas at
-<https://kishormorol.github.io/out-of-tokens/>.
+<https://frontsteplabs.github.io/out-of-tokens/>.
 
 Each idea is one Markdown file in [`ideas/`](ideas/). The registry runs on GitHub alone: an
 issue form for submissions, five small workflows, and a static site on GitHub Pages. It
