@@ -58,8 +58,8 @@ To see what would be sent without any account, run this on your machine:
 
 ```sh
 python -m out_of_tokens zenodo --dry-run \
-  --site-url https://kishormorol.github.io/out-of-tokens \
-  --repo-url https://github.com/kishormorol/out-of-tokens
+  --site-url https://frontsteplabs.github.io/out-of-tokens \
+  --repo-url https://github.com/frontsteplabs/out-of-tokens
 ```
 
 ### Go live
